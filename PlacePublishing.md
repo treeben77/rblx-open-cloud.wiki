@@ -42,10 +42,10 @@ uploads an `.rblx` file to Roblox, saves & publishes it as the place, and return
 |ServiceUnavailable|Roblox, as usual, is having some downtime.|
 
 ## Example
-this example will get the key 'key-name' in the datastore 'datastore-name', print it and the [[metadata|DataStoreService#metadata]], then it'll set the key's value to "data" and finally it'll remove it.
+this example will save the file at "path-to/place-file.rbxl" to the place"place-id-here" inside of "universe-id-here".
 ```py
 import rblx_opencloud
-rblx_opencloud.api_key = "api-key-from-step-1"
+rblx_opencloud.api_key = "ur-api-key"
 
 #create a PlacePublishing object with your universe
 PlacePublishing = rblx_opencloud.PlacePublishing(universe="universe-id-here")
