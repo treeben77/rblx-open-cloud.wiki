@@ -44,26 +44,6 @@ uploads an `.rblx` file to Roblox, saves & publishes it as the place, and return
 ## Example
 this example will get the key 'key-name' in the datastore 'datastore-name', print it and the [[metadata|DataStoreService#metadata]], then it'll set the key's value to "data" and finally it'll remove it.
 ```py
-# import the libaray and give it the key; PROTIP: the key should be stored in an environ value
-import rblx_opencloud
-rblx_opencloud.api_key = "totally-legit-key-right-here"
-
-# create a DataStoreService instance with your universe ID
-DataStoreService = rblx_opencloud.DataStoreService(universe=1)
-
-# get the datastore optionally with a scope; scope defaults to global in roblox
-experiment = DataStoreService.getDataStore("datastore-name", scope="global")
-
-# this will get a key called 'key-name'
-value, metadata = experiment.get("key-name")
-print(value, metadata)
-
-# this will set a key called 'key-name' with data 'data' and user IDs as ROBLOX's user ID
-version = experiment.set("key-name", "data", users=[1])
-
-# deletes the key
-experiment.remove("key-name")
-```py
 import rblx_opencloud
 rblx_opencloud.api_key = "api-key-from-step-1"
 
