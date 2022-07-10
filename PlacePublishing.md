@@ -1,9 +1,5 @@
 ## PlacePublishing
-Used to access data stores.
-create like this:
-```py
-DataStoreService = rblx_opencloud.DataStoreService(universe="universe-id-here")
-```
+used to save or publish places.
 
 ### Properties
 |Name |Type |Description |
