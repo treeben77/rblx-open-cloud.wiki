@@ -152,7 +152,7 @@ Roblox equivalent: [GlobalDataStore:GetAsync()](https://developer.roblox.com/en-
 |ServiceUnavailable|Roblox, as usual, is having some downtime.|
 
 ## Metadata
-Metadata a dictionary is returned in the 2nd value by [[get|DataStoreService#get]] and [[getVersion|DataStoreService#getVersion]] functions. It contains the current version ID, created & updated timestamp, userids and metadata.
+Metadata a dictionary is returned in the 2nd value by [[get|DataStoreService#getkeystr---tupleunionstr-dict-list-int-float-dict]] and [[getVersion|DataStoreService#getversionkeystr-versionstr---tupleunionstr-dict-list-int-float-dict]] functions. It contains the current version ID, created & updated timestamp, userids and metadata.
 |Keys|Type |Description |
 |---|---|---|
 |version|str|the entry's version ID|
